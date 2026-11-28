@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Το Portfolio μου</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Γεια! Είμαι η Ευδοκία</h1>
