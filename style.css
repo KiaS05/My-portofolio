@@ -1,7 +1,8 @@
 body {
-    font-family: 'Courier New', monospace;
-    background-color: #ffe4c4;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f5e9d0;
     text-align: center;
     margin-top: 50px;
 }
-h1 { color: #a52a2a; }
+h1 { color: #bf2b54; }
+p { color: #da6c81; }
