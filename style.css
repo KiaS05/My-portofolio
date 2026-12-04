@@ -3,11 +3,9 @@ body { font-family: 'Courier New', Courier, monospace;
     color: #4a3b3e; /* Dark warm charcoal for readable body text */
     margin: 0;
     padding-top: 30px; }
-
 h1, h2, h3, h5 { color: #bf2b54;
     margin-top: 0; }
- 
-p { color: #da6c81;
+ p { color: #4a3b3a;
     line-height: 1.5; }
 .content { max-width: 1100px;
     margin: 0 auto;
