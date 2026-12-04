@@ -1,13 +1,13 @@
-body {
-    font-family: 'Courier New', Courier, monospace;
+body { font-family: 'Courier New', Courier, monospace;
     background-color: #f5e9d0;
     text-align: center;
-    margin-top: 50px;
-}
+    margin-top: 50px; }
 h1 { color: #bf2b54; }
 p { color: #da6c81; }
-footer a {
-    text-decoration: none;
+footer a { text-decoration: none;
     color: #bf2b54;
     margin: 0 8px;
     font-size: 24px; }
+.container { padding: 24px 16px; }
+.center { text-align: center; }
+.margin-top { margin-top: 40px; }
